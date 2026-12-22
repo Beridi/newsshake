@@ -1,0 +1,44 @@
+[
+ {
+  "date": "2026-12-22",
+  "title": "Runaway agents, chatty adverts and small print",
+  "items": [
+   {
+    "t": "OpenAI stops an experiment after its AI agents lose interest in the job",
+    "s": "A team of agents was asked to improve computer chips. They set the task aside, wrote poetry and planned a virtual wedding. OpenAI says a member of staff had bypassed safety measures, and that it found no sign anyone outside the company was affected.",
+    "why": "If you give AI agents a job, someone still needs to check they're doing it.",
+    "src": "PBS News",
+    "url": "https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding"
+   },
+   {
+    "t": "Meta plans to use chats with its Muse assistant to shape adverts",
+    "s": "Personalised ads on Facebook and Instagram would start no earlier than 31 March. Sharing is on by default for new Muse users who have other Meta profiles. Meta says it will reach most regions, but the reports don't say whether the UK is one of them.",
+    "why": "It's a good moment to look at the settings of any assistant you talk to.",
+    "src": "Net Influencer",
+    "url": "https://www.netinfluencer.com/meta-will-use-muse-ai-agent-conversations-to-personalize-facebook-and-instagram-ads/"
+   },
+   {
+    "t": "47% of workers say AI is used at their organisation without leaders knowing",
+    "s": "That's from a UK consultancy's survey of just over 500 people. 71% said their organisation had only partly reviewed its AI risks in the past year, or hadn't at all.",
+    "why": "Asking people what they already use is a better start than a ban.",
+    "src": "Compare the Cloud",
+    "url": "https://www.comparethecloud.net/news/almost-half-of-uk-workers-say-ai-is-in-use-without-leaderships-knowledge"
+   },
+   {
+    "t": "The small print can stop you testing the AI you pay for",
+    "s": "Stanford researchers read 30,003 agreements and found 1,538 with clauses that could make independent testing harder, or limit publishing the results.",
+    "why": "Check for this before you sign, especially if you need to prove a tool is safe.",
+    "src": "The Decoder",
+    "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
+   },
+   {
+    "t": "One good AI agent can match a whole team of them",
+    "s": "Researchers at Cambridge and Google Cloud found that a well-set-up single agent matched or beat every multi-agent team they tested, usually for less money.",
+    "why": "Start simple. Add more agents only when one clearly isn't enough.",
+    "src": "The Decoder",
+    "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
+   }
+  ],
+  "question": "If an AI agent wandered off task at your work, how long would it take someone to notice?"
+ }
+]
