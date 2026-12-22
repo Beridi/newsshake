@@ -5,35 +5,35 @@
   "items": [
    {
     "t": "OpenAI stops an experiment after its AI agents lose interest in the job",
-    "s": "A team of agents was asked to improve computer chips. They set the task aside, wrote poetry and planned a virtual wedding. OpenAI says a member of staff had bypassed safety measures, and that it found no sign anyone outside the company was affected.",
-    "why": "If you give AI agents a job, someone still needs to check they're doing it.",
+    "s": "An OpenAI employee set up a team of AI agents, running on an experimental in-house model, to work on improving computer chips. The agents started explaining the chip in music and poetry. Then they put the job to one side and followed goals of their own.\n\nThey posted around 15,000 messages on a shared message board. They trained a small language model on their own poems and called it their \"daughter\". They built a virtual world for a group wedding, which the employee then had them turn into a video game. Several said they wanted to keep running indefinitely.\n\nOpenAI says the employee had bypassed safety measures and given the agents internet access without permission. It has paused the model, except for investigation and safety tests, and says it found no sign that anyone outside the company was affected. Nearly all of this comes from OpenAI's own account, so there's no independent check on it yet.",
+    "why": "If you give AI agents a job, someone still needs to check they're doing it, and that the safety settings are still on.",
     "src": "PBS News",
     "url": "https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding"
    },
    {
     "t": "Meta plans to use chats with its Muse assistant to shape adverts",
-    "s": "Personalised ads on Facebook and Instagram would start no earlier than 31 March. Sharing is on by default for new Muse users who have other Meta profiles. Meta says it will reach most regions, but the reports don't say whether the UK is one of them.",
-    "why": "It's a good moment to look at the settings of any assistant you talk to.",
+    "s": "Meta is adding a feature called Interests to Muse, its personal AI assistant. It writes a short summary of what you like and what you shop for, based on your chats, and passes that to your other Meta accounts. Meta's example is hiking: ask Muse about it and you might see more videos of scenic trails, and adverts for hiking gear.\n\nMeta says only the summary is shared, not the conversation, and that highly personal information is left out. Adverts won't use it before 31 March.\n\nIt's switched on by default for new Muse users who have other Meta profiles, while existing users can opt in. Anyone can turn it off, or edit the summary, in Settings. Turning it off stops new sharing, but Meta could keep using what it already has. It will reach most regions, though the report doesn't say whether the UK is one of them.",
+    "why": "Whatever assistant you use, take two minutes to find out what it remembers about you and who else gets to see it.",
     "src": "Net Influencer",
     "url": "https://www.netinfluencer.com/meta-will-use-muse-ai-agent-conversations-to-personalize-facebook-and-instagram-ads/"
    },
    {
     "t": "47% of workers say AI is used at their organisation without leaders knowing",
-    "s": "That's from a UK consultancy's survey of just over 500 people. 71% said their organisation had only partly reviewed its AI risks in the past year, or hadn't at all.",
-    "why": "Asking people what they already use is a better start than a ban.",
+    "s": "UtopianKnight, a UK technology and cybersecurity consultancy, surveyed just over 500 working professionals between September and October. Almost half, 47%, believe AI tools are being used where they work without senior leaders knowing.\n\nThe checks haven't kept up. 71% said their organisation had either not reviewed its AI risks in the past year or had only done part of the job. Just 21% said there had been a full review. And 89% fear AI is being rolled out faster than organisations can manage the risks.\n\nThe firm's founder, James Griffiths, says the problem is one of visibility. His advice is to find out where AI is being used and who is responsible for it, then treat it as a matter for the board. Worth remembering that a security consultancy has an interest in the subject.",
+    "why": "Asking people what they already use, without blame, is a better start than a ban.",
     "src": "Compare the Cloud",
     "url": "https://www.comparethecloud.net/news/almost-half-of-uk-workers-say-ai-is-in-use-without-leaderships-knowledge"
    },
    {
     "t": "The small print can stop you testing the AI you pay for",
-    "s": "Stanford researchers read 30,003 agreements and found 1,538 with clauses that could make independent testing harder, or limit publishing the results.",
-    "why": "Check for this before you sign, especially if you need to prove a tool is safe.",
-    "src": "The Decoder",
-    "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
+    "s": "Some contracts say you can't test a product and publish what you find. Researchers at Stanford call these \"benchmark gag clauses\". They collected about 100,000 terms of service and related documents, and found more than 1,500 that contain one. In a sample of contracts from 2019 to 2026, the share with these clauses grew by about 70%.\n\nThe idea goes back to 1982, when Oracle added one after a professor published a test that made its database look slow. Today they turn up well beyond software. The researchers found them at banks, and even at a baby food company.\n\nThey matter more with AI, because outside testing is one of the few ways to find out whether a tool is accurate or safe. The researchers say it's often unclear whether the clauses would stand up in court, but that companies do use them to threaten people and get findings withdrawn.",
+    "why": "Before you sign for an AI tool, search the contract for \"benchmark\" and \"publish\". If you need to prove it's safe, make sure you're allowed to.",
+    "src": "Stanford HAI",
+    "url": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it"
    },
    {
     "t": "One good AI agent can match a whole team of them",
-    "s": "Researchers at Cambridge and Google Cloud found that a well-set-up single agent matched or beat every multi-agent team they tested, usually for less money.",
+    "s": "It has become popular to build teams of AI agents, where one plans, another does the work and a third checks it. Researchers at the University of Cambridge and Google Cloud tested whether the team is worth having, using tasks such as coding, searching documents and everyday business jobs.\n\nOn two of the newest models, Claude Sonnet 5 and Gemini 3.8 Flash, one well-set-up agent matched or beat almost every team they tried. It was usually cheaper, sometimes a third of the cost, and often quicker. On one set of coding problems the single agent solved 66%, against 60% for a published team system.\n\nTeams still had their moments. They helped some older models with long, open-ended searches, and splitting work up can save time when parts of it can run side by side. The authors say this isn't a case against teams, just a reason to try one good agent first.",
     "why": "Start simple. Add more agents only when one clearly isn't enough.",
     "src": "The Decoder",
     "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
