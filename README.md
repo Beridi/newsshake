@@ -27,3 +27,5 @@ A new edition goes live every Friday morning (UK time) without a sign-off step.
 ## The website
 
 `docs/` is the whole AIYourOrg website, served by GitHub Pages. It is generated, so don't edit it by hand. `embed/` holds the same pages as pasted into Google Sites.
+
+`sponsors.json` is the sponsor list shown in the footer of every page, read live. Each has a `name`, and optionally a `url`, a `logo` (a data URI) and a height `h` in pixels. Keep it in step with `sponsors.json` in the website source.
