@@ -23,3 +23,7 @@ A new edition goes live every Friday morning (UK time) without a sign-off step.
 - Say who ran a survey and how many people it asked. Never state more than the source does.
 - Never use anything from the WhatsApp group.
 - End with one question for the group.
+
+## The website
+
+`docs/` is the whole AIYourOrg website, served by GitHub Pages. It is generated, so don't edit it by hand. `embed/` holds the same pages as pasted into Google Sites.
