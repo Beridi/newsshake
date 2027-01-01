@@ -1,5 +1,47 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Long letters, lost code and folded boxes",
+  "items": [
+   {
+    "t": "NHS trust says AI-written complaints are quoting laws that don't exist",
+    "s": "The trust that runs Royal Stoke and County Hospital says some complaints from patients and families have turned from heartfelt emails into huge AI-generated documents. Some quote court cases or laws that don't exist.\n\nStaff can't skip them. Professor Katie Maddock, who chairs the trust's quality committee, told the board that each one has to be read, because somewhere inside is \"a kernel of something that needs a response\". The acting chief executive said the same thing is happening with job applications. The chief nurse had a simple idea: ring the family.\n\nOther places are setting limits. New guidance for employment tribunals caps a simple claim at 500 words, with the limits starting in late February. It also warns that AI tools invent cases, and that asking one to check its own work isn't enough. The trust gave no figures, so we don't know how common these letters are.",
+    "why": "AI makes it easy to write more. The reader still has one pair of eyes, so ask it for the short version and check every law it quotes.",
+    "src": "Resultsense",
+    "url": "https://www.resultsense.com/news/2026-12-28-royal-stoke-nhs-ai-complaint-letters/"
+   },
+   {
+    "t": "Reed's boss says AI is \"devouring\" UK jobs. Others aren't so sure",
+    "s": "James Reed, who runs the recruitment firm Reed, told BBC Radio 4 that jobs are being \"devoured, literally, by artificial intelligence\". Adverts for graduate jobs on his firm's website have dropped from 180,000 four years ago to 40,000 in 2026. He says programming and data entry have been hit hardest, and he expects the change to speed up.\n\nHe doesn't put it all down to AI. He also blames the rise in the National Insurance that employers pay.\n\nThe Institute of Student Employers sees it differently. Its survey of 155 large employers found graduate hiring went up 4% this year, and its chief executive says cuts are down to an uncertain economy, not AI. Both can be true: Reed is counting adverts on one website, while the institute asked big employers. Nobody has an official figure for how many jobs AI has taken.",
+    "why": "If your organisation is cutting junior roles, ask who will have the experience to check the AI's work in five years.",
+    "src": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/is-ai-taking-uk-jobs-james-reed-graduate-ads-fall-80-percent-what-data-shows"
+   },
+   {
+    "t": "A hacker copied Google's Gemini 4 code over Christmas",
+    "s": "Google says someone broke into one of its testing systems on Christmas Eve and Christmas Day and copied code for two of its Gemini 4 AI models, called Hydrogen and Carbon. Both are already available for the public to use, but the code behind them isn't.\n\nThe way in was a weakness involving an employee's login. Google says it has blocked the intruder and is working with the police to find out who it was. It found no sign that customer or user data was touched, that the models were tampered with, or that unreleased models were reached.\n\nThere are gaps in the story. Google hasn't said exactly what was copied, how the login was misused, or why it waited until the following Tuesday to tell people. So far the only account of what happened is Google's own.",
+    "why": "Even Google can be caught out through one person's login over the holidays. It's a good week to check who still has access to what.",
+    "src": "KSL",
+    "url": "https://www.ksl.com/article/51655439/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says"
+   },
+   {
+    "t": "Claude's maker apologises for quietly checking people's computers",
+    "s": "Anthropic, the company behind the Claude assistant, has switched off a hidden check in its desktop app after a developer found it and wrote about it online. Between 15 and 27 December it collected details about some users' computers, such as hardware identifiers, security settings and whether they were using a VPN.\n\nThe company says it was trying to catch people who create fake accounts in bulk and resell them. It says the test reached fewer than 10% of personal accounts, left out business ones, and never read chats or documents. One of its engineers wrote: \"That wasn't okay at all, whatever our reasons were.\"\n\nAnthropic says it is deleting the data, except where the law says it must keep it. Those figures are its own and haven't been independently checked. We should also say that Claude helps to write NewsShake.",
+    "why": "An app on your computer can see more than a website can. If you don't need the desktop version, the browser will often do.",
+    "src": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+   },
+   {
+    "t": "Two humanoid robots spend 20 hours folding boxes",
+    "s": "Xiaomi, the Chinese company best known here for phones, says two of its humanoid robots folded 3,294 plastic storage boxes during a 20-hour run at its car factory. They took each empty box off a conveyor, pressed the sides flat and put it back. If they shared the work evenly, that's about 44 seconds a box.\n\nThe small print is more interesting. Xiaomi hasn't said whether people stepped in to help, how many attempts failed, or how long a person takes. Most of the video is sped up 300 times, and one clip shows a robot getting it wrong and trying again.\n\nAway from that one job, things were harder. In places they hadn't seen before, robots using the same AI fully completed 54% of attempts, and only five out of 18 when they had to use a tool. All the figures come from Xiaomi.",
+    "why": "When you see an impressive demo, ask what happens when the task changes slightly. That's where most of the work still is.",
+    "src": "Humanoid Guide",
+    "url": "https://humanoid.guide/xiaomi-humanoids-fold-3294-boxes-in-20-hours-company-says/"
+   }
+  ],
+  "question": "What's one thing you'd like AI to make shorter in 2027?"
+ },
+ {
   "date": "2026-12-28",
   "title": "Pushy patients, camera glasses and borrowed names",
   "items": [
